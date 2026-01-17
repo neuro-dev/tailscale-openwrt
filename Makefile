@@ -8,15 +8,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=tailscale
-PKG_VERSION:=1.78.1
+PKG_VERSION:=1.92.5
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/tailscale/tailscale/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=dbc25cc241bb233f183475f003d5508af7b45add1ca548b35a6a6fea91fb91af
+PKG_HASH:=b73c6d61c5713eb510ccba5352aa6145651f789cac596f5029e053e6b8c4531a
 
-PKG_MAINTAINER:=Zephyr Lykos <self@mochaa.ws>, \
-                Sandro Jäckel <sandro.jaeckel@gmail.com>
+PKG_MAINTAINER:=wozcom <wozcom@ya.ru>
 PKG_LICENSE:=BSD-3-Clause
 PKG_LICENSE_FILES:=LICENSE
 

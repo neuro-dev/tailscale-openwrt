@@ -1,4 +1,5 @@
-# Tailscale
+# Tailscale v1.92.5
+
 This readme should help you with tailscale client setup.
 
 > [!NOTE]
